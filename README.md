@@ -1,4 +1,4 @@
-🍕SNOOPERONI-Browser-Based-Reconnaissance-Tool
+SNOOPERONI-Browser-Based-Reconnaissance-Tool 🍕
 -----------------------------------------------
     This is a simple Reconnaissance tool that can collect basic browser details,GPS location,Camera,Audio,Video
     and also works like a remote XSS , and can be accessed from telegram
