@@ -29,7 +29,9 @@ What can it capture
 How it works
 -------------
 
-    This website can generate a URL that when  visited on a browser , captures data based on what selected and returns it to the provided telegram bot (to user of the chat id)
+    This website can generate a URL that when  visited on a browser,
+    captures data based on what selected and returns it to the
+    provided telegram bot (to user of the chat id)
 
 
 Disclaimer :
