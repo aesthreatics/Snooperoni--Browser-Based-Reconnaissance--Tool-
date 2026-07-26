@@ -12,11 +12,19 @@ Prerequisites
 
 Caution
 --------
-    Telegram bot token can be exposed by target while accessing
+    Telegram bot token can be exposed by target while accessing (the target url code contains the TOKEN)
 
 Run
 ----
-    you can host this somewhere and access it
+    you can host these entire files somewhere and access it
+
+What can it capture
+-------------------
+    Basic System details
+    Ip address Details
+    Audio (Permission Required)
+    Location (Permission Required)
+    Photo & Video (Permission Required)
 
 
 Disclaimer :
