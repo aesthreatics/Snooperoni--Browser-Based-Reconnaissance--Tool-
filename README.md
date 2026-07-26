@@ -26,6 +26,11 @@ What can it capture
     Location (Permission Required)
     Photo & Video (Permission Required)
 
+How it works
+-------------
+
+    This website can generate a URL that when  visited on a browser , captures data based on what selected and returns it to the provided telegram bot (to user of the chat id)
+
 
 Disclaimer :
 # STRICTLY FOR EDUCATIONAL PURPOSES
